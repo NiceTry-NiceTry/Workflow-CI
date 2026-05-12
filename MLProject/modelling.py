@@ -4,7 +4,7 @@ import mlflow
 import mlflow.sklearn
 
 if __name__ == "__main__":
-    url = "https://raw.githubusercontent.com/plotly/datasets/master/diabetes.csv"
+    df = pd.read_csv('diabetes_clean.csv')
     print("Mengunduh data...")
     df = pd.read_csv(url)
     
